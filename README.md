@@ -1,6 +1,6 @@
-# 🛡️ AutoPatch — Multi-Agent DevSecOps Audit Pipeline
+# 🛡️ AgenticAudit — Multi-Agent DevSecOps Audit Pipeline
 
-**AutoPatch** is an autonomous DevSecOps audit pipeline and vulnerability patcher. It accepts code snippets, analyzes them through a 3-agent AI workflow, performs live vulnerability verification, and generates a side-by-side patch diff along with a detailed security report.
+**AgenticAudit** is an autonomous DevSecOps audit pipeline and vulnerability patcher. It accepts code snippets, analyzes them through a 3-agent AI workflow, performs live vulnerability verification, and generates a side-by-side patch diff along with a detailed security report.
 
 ---
 
@@ -49,7 +49,7 @@
 ## 📁 Repository Structure
 
 ```
-AutoPatch/
+AgenticAudit/
 ├── backend/                  # Node.js + Express API server
 │   ├── src/
 │   │   ├── config/           # Supabase client setup
@@ -113,7 +113,7 @@ AutoPatch/
    SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
    GEMINI_API_KEY=your-gemini-api-key
    ```
-   *(Note: AutoPatch includes fallback logic if API keys are missing so you can test immediately!)*
+   *(Note: AgenticAudit includes fallback logic if API keys are missing so you can test immediately!)*
 
 5. *(Optional)* Seed known vulnerability vectors into Supabase:
    ```bash
@@ -159,7 +159,7 @@ npm run dev
 
 ---
 
-## 🧪 Testing AutoPatch
+## 🧪 Testing AgenticAudit
 
 1. Open `http://localhost:3000` in your web browser.
 2. Click **⚡ Load Sample Vulnerability...** in the top navigation header and choose a preset:

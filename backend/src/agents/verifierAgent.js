@@ -28,7 +28,7 @@ export async function verifyVulnerability(scannerResult, code, language) {
             ecosystem: language?.toLowerCase() === 'python' ? 'PyPI' : 'npm'
           }
         }),
-        timeout: 5000
+        signal: AbortSignal.timeout(5000)
       });
 
       if (response.ok) {
